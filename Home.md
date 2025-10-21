@@ -18,5 +18,5 @@ TabSort() - use for putting your tables into a visual shown as a table with bord
 
 # Work in progress notes for users.
 
-1. TabSort() finished.
+1. TabSort() will be next function finished.
 2. InBetw() with title
